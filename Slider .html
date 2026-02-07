@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Image Slider</title>
+        <style>
+
+            .myslides {
+                width: 1000px;
+                height: 600px;
+            }
+            </style>
+
+    </head>
+    <body>
+        <section>
+            <img class="myslides" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfwaCmYDWDCx-SLolpYEliZ86sWkeecAv_Tg&s">
+            <img class="myslide" src="https://i.pinimg.com/736x/5b/ce/d9/5bced915078ae41d6b4977223c081397.jpg">
+        </section>
+        <script>
+            var myIndex =0;
+            carousel();
+
+            function carousel() {
+                var i;
+                var x =                            document.getElementsByClassName("myslides");
+                for (i = 0; i  < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                myIndex++;
+                if (myIndex > x.length) { myIndex = 1 }
+                x[myIndex - 1 ].style.display = "block";
+                setTimeout(carousel, 3000); // Channge image every 3 seconds
+            }
+                </script>
+                </body>
+                </html>
